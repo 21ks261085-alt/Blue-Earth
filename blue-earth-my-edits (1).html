@@ -1,0 +1,141 @@
+<!DOCTYPE html>\n<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blue Earth — Protect Our Oceans</title>
+<style>
+:root{--navy:#062d46;--deep:#041f35;--blue:#087b9b;--aqua:#72d5d2;--cream:#f5f2e8;--coral:#ff9b78}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:var(--cream);color:var(--navy)}
+nav{position:absolute;z-index:2;top:0;left:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:24px 7%;color:white}
+.logo{font-size:1.2rem;letter-spacing:.16em;font-weight:bold}nav a{color:white;text-decoration:none;margin-left:25px;font:600 .8rem Arial,sans-serif;letter-spacing:.1em}
+.hero{min-height:760px;height:95vh;max-height:900px;position:relative;overflow:hidden;color:white;background:linear-gradient(180deg,#70c9d0 0%,#d5d9c5 40%,#1784a4 58%,#043b5b 100%)}
+.sun{position:absolute;width:190px;height:190px;border-radius:50%;background:#ffd58a;top:22%;right:19%;box-shadow:0 0 80px #ffe6a9}
+.horizon{position:absolute;top:48%;width:100%;height:10%;background:linear-gradient(180deg,#b9d4c8aa,#4aa7b3aa);clip-path:polygon(0 55%,12% 40%,25% 54%,39% 38%,52% 55%,68% 35%,82% 53%,100% 30%,100% 100%,0 100%)}
+.wave{position:absolute;left:-10%;width:120%;height:30%;border-radius:48% 52% 0 0/20% 25% 0 0;background:linear-gradient(180deg,#3eb0c0,#087b9b 45%,#06466a);top:55%;transform:rotate(-2deg)}
+.wave.two{top:63%;left:-5%;background:linear-gradient(180deg,#167f9e,#053c5c);transform:rotate(2deg);opacity:.95}
+.hero-content{position:relative;z-index:1;padding:180px 9% 0;max-width:760px}
+.eyebrow{font:700 .72rem Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#e7f7ee}
+h1{font-size:clamp(3.3rem,8vw,7rem);line-height:.91;margin:22px 0;letter-spacing:-.055em;font-weight:500}
+.hero p{font:1rem/1.7 Arial,sans-serif;max-width:440px;color:#f1fbf6}
+.cta{display:inline-block;margin-top:18px;padding:14px 22px;border:1px solid #fff;border-radius:40px;color:white;text-decoration:none;font:700 .75rem Arial,sans-serif;letter-spacing:.12em}
+.seal{position:absolute;right:8%;bottom:7%;z-index:1;border:1px solid #ffffff88;border-radius:50%;width:120px;height:120px;display:grid;place-items:center;text-align:center;font: .65rem/1.5 Arial,sans-serif;letter-spacing:.12em}
+section{padding:95px 9%}.intro{display:grid;grid-template-columns:1fr 1.1fr;gap:9%;align-items:center}
+.kicker{font:700 .7rem Arial,sans-serif;letter-spacing:.2em;color:var(--blue);text-transform:uppercase}
+h2{font-size:clamp(2.3rem,5vw,4.3rem);line-height:1;margin:18px 0 24px;font-weight:500;letter-spacing:-.04em}
+.bodycopy{font:1rem/1.8 Arial,sans-serif;color:#47616b}
+.fact{background:#dcece5;border-radius:48% 52% 45% 55%/50%;min-height:320px;display:flex;align-items:center;justify-content:center;text-align:center;padding:45px}
+.fact strong{display:block;font-size:4rem;color:#087b9b}.fact span{font: .85rem/1.6 Arial,sans-serif;max-width:220px;display:block;margin:auto}
+.cards{background:#e8eee6}.cards-head{text-align:center;max-width:650px;margin:0 auto 45px}.cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fffdf6;border-radius:18px;padding:28px;min-height:250px;box-shadow:0 12px 30px #0a34420c}
+.card .symbol{font-size:2.2rem}.card h3{font-size:1.5rem;margin:18px 0 10px}.card p{font: .9rem/1.7 Arial,sans-serif;color:#557078}
+.actions{background:var(--deep);color:white}.actions .bodycopy{color:#c0d7d8}.action-list{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:35px}
+.action{border:1px solid #4b7784;border-radius:14px;padding:20px;font: .95rem/1.5 Arial,sans-serif}.action b{color:#9ee5dc}
+.quiz{background:#f5f2e8}.quizbox{max-width:700px;margin:auto;background:white;border-radius:22px;padding:32px;box-shadow:0 15px 45px #062d4610}
+.quizbox h3{font-size:1.7rem;margin-top:0}.quizbox button{background:#087b9b;color:white;border:0;border-radius:30px;padding:12px 20px;margin:8px 6px 0 0;cursor:pointer;font-weight:bold}.quizbox button:hover{background:#04536e}#feedback{font: .95rem/1.6 Arial,sans-serif;margin-top:18px;min-height:28px;color:#087b68}
+footer{background:#031a2b;color:#c5dddd;padding:35px 9%;font: .8rem/1.7 Arial,sans-serif;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){nav{padding:18px 6%}nav a{margin-left:10px;font-size:.65rem}.hero{min-height:690px}.hero-content{padding:160px 7% 0}.sun{width:130px;height:130px;right:12%;top:25%}.seal{width:90px;height:90px;right:6%;bottom:5%;font-size:.55rem}section{padding:70px 7%}.intro{grid-template-columns:1fr;gap:35px}.cards-grid{grid-template-columns:1fr}.action-list{grid-template-columns:1fr}}
+</style>
+</head>
+<body class="">
+<nav><div class="logo">BLUE EARTH</div><div><a href="#why">WHY IT MATTERS</a><a href="#act">TAKE ACTION</a></div></nav>
+<header class="hero">
+  <div class="sun"></div><div class="horizon"></div><div class="wave"></div><div class="wave two"></div>
+  <div class="hero-content">
+    <div class="eyebrow">A cleaner ocean. A brighter future.</div>
+    <h1>Our ocean<br>is our home.</h1>
+    <p>Pollution travels from our streets to our rivers and seas. Small choices, made by many people, can help protect the blue world we all share.</p>
+    <a class="cta" href="#why">DISCOVER THE STORY ↓</a>
+  </div>
+  <div class="seal">KEEP THE<br>OCEAN<br>BLUE ✦</div>
+</header>
+<main>
+<section class="intro" id="why">
+  <div><div class="kicker">01 — Understand the problem</div><h2>Healthy oceans help our planet thrive.</h2>
+  <p class="bodycopy">Oceans support marine life, provide food and help regulate Earth's climate. But plastic waste, chemical pollution and other human activities can harm ocean habitats and the creatures living in them.</p></div>
+  <div class="fact"><div><strong>1 ocean</strong><span>One connected blue world. What we do on land can affect life far out at sea.</span></div></div>
+</section>
+<section class="cards">
+  <div class="cards-head"><div class="kicker">02 — Know what harms the sea</div><h2>Pollution has many forms.</h2><p class="bodycopy">Understanding the problem is the first step towards making a difference.</p></div>
+  <div class="cards-grid">
+    <article class="card"><div class="symbol">🧴</div><h3>Plastic waste</h3><p>Bags, bottles and tiny plastic pieces can remain in the environment and harm marine animals.</p></article>
+    <article class="card"><div class="symbol">💧</div><h3>Dirty water</h3><p>Untreated wastewater and harmful chemicals can pollute rivers and eventually reach the ocean.</p></article>
+    <article class="card"><div class="symbol">🛢️</div><h3>Oil &amp; chemicals</h3><p>Spills and unsafe disposal can damage coastlines and disturb delicate sea habitats.</p></article>
+  </div>
+</section>
+<section class="actions" id="act">
+  <div class="kicker" style="color:#9ee5dc">03 — Be part of the change</div><h2>Little actions.<br>Big waves of change.</h2>
+  <p class="bodycopy">You do not need to do everything. Start with one helpful habit and encourage others to join you.</p>
+  <div class="action-list">
+    <div class="action"><b>01 / Carry a reusable bottle</b><br>Choose reusable items when you can.</div>
+    <div class="action"><b>02 / Say no to littering</b><br>Put waste in the right bin and keep drains clear.</div>
+    <div class="action"><b>03 / Reduce and reuse</b><br>Use less single-use plastic and reuse what is safe to reuse.</div>
+    <div class="action"><b>04 / Join a clean-up</b><br>Take part in a supervised local clean-up with an adult.</div>
+  </div>
+</section>
+<section class="quiz">
+  <div class="quizbox"><div class="kicker">A tiny ocean quiz</div><h3>Which choice helps reduce plastic pollution?</h3>
+    <button onclick="answer(false)">Use a new plastic bag every time</button>
+    <button onclick="answer(true)">Carry a reusable shopping bag</button>
+    <button onclick="answer(false)">Leave litter on the beach</button>
+    <div id="feedback" aria-live="polite"></div>
+  </div>
+</section>
+</main>
+<footer><div><b>BLUE EARTH</b><br>Protect the ocean. Protect our future.</div><div>Made for a cleaner, healthier planet ✦</div></footer>
+<script>
+function answer(correct){
+ const f=document.getElementById('feedback');
+ f.textContent=correct?'That’s right! Reusable bags can help reduce single-use plastic. 🌊':'Try again! Think about which choice creates less waste.';
+}
+</script>
+
+<style>
+#edit-tools{position:fixed;z-index:99;right:16px;bottom:16px;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;max-width:calc(100% - 32px)}
+#edit-tools button{border:0;border-radius:999px;padding:12px 16px;background:#062d46;color:white;font:700 13px Arial,sans-serif;box-shadow:0 5px 18px #001a2b44;cursor:pointer}
+#edit-tools button.secondary{background:#fffdf6;color:#062d46}
+body.editing [contenteditable="true"]{outline:2px dashed #ff9b78;outline-offset:4px;cursor:text}
+#edit-hint{position:fixed;z-index:98;left:16px;bottom:18px;background:#fffdf0;color:#062d46;padding:10px 14px;border-radius:12px;font:12px/1.4 Arial,sans-serif;box-shadow:0 5px 18px #001a2b22;display:none;max-width:58%}
+body.editing #edit-hint{display:block}
+</style>
+<div id="edit-hint">Edit mode is on — tap any heading or paragraph to change its words. Select “Download my edits” to save your updated website.</div>
+<div id="edit-tools">
+  <button id="edit-toggle" type="button">✎ Edit website</button>
+  <button id="save-edits" class="secondary" type="button">↓ Download my edits</button>
+</div>
+<script>
+(() => {
+  const toggle = document.getElementById('edit-toggle');
+  const save = document.getElementById('save-edits');
+  let editing = false;
+  const editable = 'h1,h2,h3,p,.eyebrow,.kicker,.seal,.logo,.action,.fact span,footer div,nav a,.cta';
+  function setEditing(on) {
+    editing = on;
+    document.body.classList.toggle('editing', on);
+    document.querySelectorAll(editable).forEach(el => {
+      if (!el.closest('#edit-tools') && !el.closest('#edit-hint')) {
+        el.contentEditable = on ? 'true' : 'false';
+        el.spellcheck = on;
+      }
+    });
+    toggle.textContent = on ? '✓ Finish editing' : '✎ Edit website';
+  }
+  toggle.addEventListener('click', () => setEditing(!editing));
+  save.addEventListener('click', () => {
+    setEditing(false);
+    const copy = document.documentElement.cloneNode(true);
+    copy.querySelectorAll('[contenteditable]').forEach(el => el.removeAttribute('contenteditable'));
+    copy.querySelectorAll('[spellcheck]').forEach(el => el.removeAttribute('spellcheck'));
+    const output = '<!DOCTYPE html>\\n' + copy.outerHTML;
+    const blob = new Blob([output], {type:'text/html;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'blue-earth-my-edits.html';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  });
+})();
+</script>
+
+</body></html>
